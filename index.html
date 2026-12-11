@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miguel Rol | Suporte Técnico</title>
+<meta name="claude:search" content="Portfólio pessoal elegante de um técnico de suporte em T.I. e futuro estudante de Direito, em preto, vinho e marfim com fonte serifada. Tem apresentação com retrato em moldura, sobre, experiência, formação, competências, projetos e contato. Parecido com um currículo online sóbrio de advogado ou executivo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  elegante e sério, como o currículo de um escritório de advocacia
+   IDEA   papel timbrado de escritório: filetes finos, datas na margem, assinatura discreta
+   PICTURE retrato em moldura em arco, com fio marfim deslocado
+   COLOUR preto quente #0e0b0b, vinho #6e1220, vermelho sóbrio #a5182c, marfim #efe8df
+   TYPE   Cormorant Garamond nos títulos, Inter no texto
+   LAYOUT coluna de 1080px; hero texto + retrato; seções com rótulo na margem esquerda */
+:root{color-scheme:dark;--bg:#0e0b0b;--s1:#151111;--s2:#1d1717;--line:#2e2525;--ink:#efe8df;--mute:#a79d95;--wine:#6e1220;--red:#a5182c;--red2:#c9364a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,20px)}
+:focus-visible{outline:1px solid var(--ink);outline-offset:4px}
+.fd{animation:fd .9s ease both}
+@keyframes fd{from{opacity:0;transform:translateY(12px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:rgba(14,11,11,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.mk{font:600 24px "Cormorant Garamond",serif;text-decoration:none;display:flex;align-items:center;gap:12px}
+.mk i{width:34px;height:34px;border:1px solid var(--red);display:grid;place-items:center;font-style:normal;font-size:16px;color:var(--red2)}
+.nv{display:flex;gap:26px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nv a{text-decoration:none;color:var(--mute);font-size:14px;padding:6px 0;border-bottom:1px solid transparent;white-space:nowrap;transition:color .2s}
+.nv a:hover,.nv a.on{color:var(--ink);border-color:var(--red)}
+@media(max-width:700px){.mk span{display:none}.nv{gap:18px}.nv a{font-size:13.5px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="mk" href="#inicio"><i>MR</i><span>Miguel Rol</span></a>
+  <nav class="nv" id="nv" aria-label="Seções"><a href="#sobre">Sobre</a><a href="#experiencia">Experiência</a><a href="#formacao">Formação</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav>
+</div></header>
+
+<style>
+.hero{padding:clamp(48px,8vw,104px) 0 clamp(48px,7vw,88px);background:radial-gradient(70% 90% at 85% 40%,rgba(110,18,32,.35),transparent 70%)}
+.hg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px 72px;align-items:center}
+.ey{color:var(--red2);font-size:14px;font-weight:600;display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.ey::before{content:"";width:32px;height:1px;background:var(--red2)}
+.hero h1{font-size:clamp(46px,6vw,68px);font-weight:600}
+.hero h1 i{font-style:italic;font-weight:500;color:var(--mute)}
+.rule{width:72px;height:1px;background:var(--line);margin:26px 0}
+.hero p{color:var(--mute);font-size:17px;max-width:50ch;margin:0 0 32px}
+.hero p b{color:var(--ink);font-weight:500}
+.bt{display:flex;flex-wrap:wrap;gap:14px}
+.b{text-decoration:none;font-size:15px;font-weight:500;padding:13px 26px;min-height:48px;display:inline-flex;align-items:center;border:1px solid var(--red);transition:.25s}
+.b.p{background:var(--red);color:#fff}
+.b.p:hover{background:var(--red2);border-color:var(--red2)}
+.b.s:hover{background:rgba(165,24,44,.15)}
+.por{position:relative;justify-self:end;width:min(100%,330px);margin:0 18px 18px 0}
+.por::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(239,232,223,.35);border-radius:200px 200px 0 0;pointer-events:none}
+.por .fr{position:relative;aspect-ratio:4/5;border-radius:200px 200px 0 0;overflow:hidden;background:#000}
+.por img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block;transition:transform 1.2s ease}
+.por:hover img{transform:scale(1.04)}
+.por .cap{position:absolute;left:-28px;bottom:28px;background:var(--bg);border:1px solid var(--line);padding:12px 16px;font-size:13px;color:var(--mute);line-height:1.4}
+.por .cap b{display:block;color:var(--ink);font:600 18px "Cormorant Garamond",serif}
+@media(max-width:820px){.hg{grid-template-columns:1fr}.por{justify-self:center;order:-1;width:min(78%,290px)}.por .cap{left:-12px}}
+</style>
+<section class="hero" id="inicio"><div class="wrap hg">
+  <div class="fd">
+    <div class="ey">Técnico de Suporte em T.I.</div>
+    <h1>Miguel Rol<br><i>tecnologia e Direito</i></h1>
+    <div class="rule"></div>
+    <p>Técnico de suporte no <b>Grupo Facimus</b>, em Marília. Responsável pelo estoque de T.I., pelas movimentações de máquinas e pelo mapa com mais de <b>4.000 P.As</b>. Estudante de <b>Análise e Desenvolvimento de Sistemas</b> e, a partir de 2027, de <b>Direito</b>.</p>
+    <div class="bt"><a class="b p" href="#experiencia">Conheça minha trajetória</a><a class="b s" href="#contato">Contato</a></div>
+  </div>
+  <figure class="por fd" style="animation-delay:.15s">
+    <div class="fr"><img src="assets/foto.jpg" alt="Retrato de Miguel Rol" width="480" height="600"></div>
+    <figcaption class="cap"><b>Grupo Facimus</b>Marília, SP</figcaption>
+  </figure>
+</div></section>
+
+<style>
+.nums{border-block:1px solid var(--line)}
+.nums .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.nums div{padding:26px 20px;text-align:center;border-right:1px solid var(--line)}
+.nums div:last-child{border:0}
+.nums b{display:block;font:600 40px/1.1 "Cormorant Garamond",serif;white-space:nowrap}
+.nums span{color:var(--mute);font-size:13.5px}
+@media(max-width:700px){.nums .wrap{grid-template-columns:1fr 1fr;padding:0}.nums div:nth-child(2){border-right:0}.nums div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+</style>
+<div class="nums"><div class="wrap" id="nums"></div></div>
+
+<style>
+.sec{padding:clamp(56px,8vw,100px) 0;border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px 56px}
+.lbl h2{font-size:34px}
+.lbl span{display:block;width:40px;height:1px;background:var(--red);margin-top:14px}
+.qt{font:italic 500 clamp(24px,2.6vw,30px)/1.35 "Cormorant Garamond",serif;margin:0 0 26px;color:var(--ink)}
+.qt::before{content:"“";color:var(--red2);margin-right:2px}
+.qt::after{content:"”";color:var(--red2)}
+.tx p{color:var(--mute);margin:0 0 16px;max-width:66ch}
+.tx p b{color:var(--ink);font-weight:500}
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:30px}
+.vals div{background:var(--bg);padding:20px}
+.vals b{display:block;font:600 21px "Cormorant Garamond",serif;margin-bottom:4px}
+.vals p{margin:0;font-size:14.5px;color:var(--mute)}
+@media(max-width:760px){.row{grid-template-columns:1fr}.vals{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="sobre"><div class="wrap row">
+  <div class="lbl"><h2>Sobre</h2><span></span></div>
+  <div class="tx">
+    <p class="qt">Sou um jovem que busca alcançar todos os seus objetivos, um passo de cada vez.</p>
+    <p>Entrei no <b>Grupo Facimus</b> como estagiário em <b>maio de 2025</b> e, em menos de um ano, fui efetivado como <b>técnico de suporte</b>, em <b>fevereiro de 2026</b>. Hoje respondo por partes importantes da operação, sempre com organização e atenção aos detalhes.</p>
+    <p>Gosto de ir além do que me pedem. Criei um guia de T.I. para receber novos colegas, um relatório de estoque mais claro para a equipe e um site para um corretor de imóveis.</p>
+    <p>Curso <b>Análise e Desenvolvimento de Sistemas</b> e, em <b>janeiro de 2027</b>, começo <b>Direito</b>, com o objetivo de seguir na <b>advocacia criminal</b>. Vou conciliar as duas graduações com o trabalho.</p>
+    <div class="vals">
+      <div><b>Organização</b><p>Controle de estoque e processos bem documentados.</p></div>
+      <div><b>Precisão</b><p>Conferência de cada movimentação, sem divergências.</p></div>
+      <div><b>Iniciativa</b><p>Ferramentas criadas por conta própria para a equipe.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.job{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 32px;padding:0 0 34px;margin-bottom:34px;border-bottom:1px solid var(--line)}
+.job:last-child{border:0;margin:0;padding:0}
+.job .dt{color:var(--red2);font-size:14px;font-weight:500;line-height:1.5}
+.job .dt small{display:block;color:var(--mute);font-weight:400}
+.job h3{font-size:27px}
+.job .co{color:var(--mute);font-size:15px;margin:2px 0 12px}
+.job p{color:var(--mute);margin:0 0 12px}
+.job ul{margin:0;padding:0;list-style:none}
+.job li{position:relative;padding-left:22px;margin-bottom:8px;color:#d8d0c7}
+.job li::before{content:"";position:absolute;left:0;top:.8em;width:10px;height:1px;background:var(--red2)}
+@media(max-width:600px){.job{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="experiencia"><div class="wrap row">
+  <div class="lbl"><h2>Experiência</h2><span></span></div>
+  <div>
+    <div class="job">
+      <div class="dt">Fev 2026 – atual<small id="tecd"></small></div>
+      <div>
+        <h3>Técnico de Suporte em T.I.</h3>
+        <div class="co">Grupo Facimus · Marília, SP</div>
+        <ul>
+          <li>Organização e administração do estoque de T.I., com mínimos definidos e relatório semanal de envios e retornos da manutenção.</li>
+          <li>Validação das planilhas de movimentação de máquinas entre P.As, conferindo números de série e carteiras.</li>
+          <li>Alteração e manutenção do mapa com mais de 4.000 pontos de atendimento.</li>
+          <li>Abertura e acompanhamento de chamados com a Ricoh para impressoras.</li>
+          <li>Formatação de máquinas no padrão da empresa e atendimento aos usuários pelo Service.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="job">
+      <div class="dt">Mai 2025 – Jan 2026<small>9 meses</small></div>
+      <div>
+        <h3>Estagiário de Suporte Técnico</h3>
+        <div class="co">Grupo Facimus · Marília, SP</div>
+        <p>Primeira experiência na área. Aprendi na prática a rotina do suporte, a formatação de máquinas e o controle de estoque, o que levou à efetivação como técnico.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.ec{border:1px solid var(--line);padding:28px;background:var(--s1);position:relative}
+.ec::before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:var(--wine)}
+.ec .dt{color:var(--red2);font-size:14px;font-weight:500}
+.ec h3{font-size:26px;margin:6px 0 4px}
+.ec p{color:var(--mute);margin:0 0 18px;font-size:15px}
+.ec .ob{color:var(--ink);font-size:15px;border-top:1px solid var(--line);padding-top:14px;margin:0}
+.pb{height:2px;background:var(--line);position:relative}
+.pb i{position:absolute;left:0;top:-1px;height:4px;background:var(--red2);width:0;transition:width 1.6s ease}
+.pl{display:flex;justify-content:space-between;color:var(--mute);font-size:13.5px;margin-top:10px}
+.pl b{color:var(--ink);font-weight:500}
+.cp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin-top:44px}
+.cp h3{font-size:24px;grid-column:1/-1;margin-bottom:12px}
+.cp div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cp span{color:var(--mute)}
+.lv{display:flex;gap:4px;align-items:center}
+.lv i{width:8px;height:8px;border:1px solid var(--red2);border-radius:50%}
+.lv i.f{background:var(--red2)}
+@media(max-width:720px){.ed,.cp{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="formacao"><div class="wrap row">
+  <div class="lbl"><h2>Formação</h2><span></span></div>
+  <div>
+    <div class="ed">
+      <div class="ec">
+        <div class="dt">Mai 2025 – previsão fim de 2027</div>
+        <h3>Análise e Desenvolvimento de Sistemas</h3>
+        <p>Graduação tecnológica · 2 anos e meio</p>
+        <div class="pb"><i id="adsb"></i></div>
+        <div class="pl"><span id="adst"></span><b id="adsp"></b></div>
+      </div>
+      <div class="ec">
+        <div class="dt">Início em janeiro de 2027</div>
+        <h3>Direito</h3>
+        <p>Bacharelado · presencial, noturno · <span id="dirt"></span></p>
+        <p class="ob">Objetivo: seguir carreira na <b>advocacia criminal</b>.</p>
+      </div>
+    </div>
+    <div class="cp" id="cp"><h3>Competências</h3></div>
+  </div>
+</div></section>
+
+<style>
+.pjs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pj{border:1px solid var(--line);padding:28px 24px;display:flex;flex-direction:column;transition:border-color .3s,transform .3s;background:linear-gradient(180deg,var(--s1),var(--bg))}
+.pj:hover{border-color:var(--red);transform:translateY(-4px)}
+.pj .n{font:italic 500 40px/1 "Cormorant Garamond",serif;color:var(--red2);margin-bottom:18px}
+.pj .k{color:var(--mute);font-size:13px;margin-bottom:6px}
+.pj h3{font-size:25px;margin-bottom:10px}
+.pj p{color:var(--mute);font-size:15px;margin:0 0 18px;flex:1}
+.pj .tg{font-size:13px;color:#cfc6bd;border-top:1px solid var(--line);padding-top:12px}
+.pj a{color:var(--red2);text-decoration:none;font-weight:500;font-size:14px;margin-top:12px;display:inline-block}
+.pj a:hover{text-decoration:underline}
+@media(max-width:900px){.pjs{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="projetos"><div class="wrap row">
+  <div class="lbl"><h2>Projetos</h2><span></span></div>
+  <div class="pjs" id="pjs"></div>
+</div></section>
+
+<style>
+.fc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px 48px;align-items:start}
+.fc .nm{font:600 46px/1 "Cormorant Garamond",serif}
+.fc .nm i{display:block;font-weight:500;font-size:20px;color:var(--red2);margin-top:10px}
+.fc p{color:var(--mute);margin:0 0 12px}
+.fc p b{color:var(--ink);font-weight:500}
+.fc .src{font-size:13px}
+@media(max-width:700px){.fc{grid-template-columns:1fr}}
+</style>
+<section class="sec"><div class="wrap row">
+  <div class="lbl"><h2>Empresa</h2><span></span></div>
+  <div class="fc">
+    <div class="nm">Grupo Facimus<i>do latim, “fazemos”</i></div>
+    <div>
+      <p>Formado em novembro de 2014 pelas empresas <b>Netsite Shop</b>, <b>LBtech</b> e <b>HMLB</b>, o grupo atua com <b>infraestrutura de T.I., datacenter, redes, energia, segurança e outsourcing</b>.</p>
+      <p>Oferece suporte 24×7, contratos de longo prazo com SLAs e times residentes nos clientes.</p>
+      <p class="src">Fonte: site e perfil público do Grupo Facimus.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ct{padding:clamp(64px,9vw,112px) 0;text-align:center;background:radial-gradient(60% 100% at 50% 100%,rgba(110,18,32,.35),transparent 70%)}
+.ct h2{font-size:clamp(38px,5vw,54px)}
+.ct h2 i{color:var(--red2);font-weight:500}
+.ct p{color:var(--mute);max-width:52ch;margin:16px auto 34px}
+.ci{display:inline-grid;grid-template-columns:repeat(3,auto);gap:0;border:1px solid var(--line)}
+.ci div{padding:16px 26px;border-right:1px solid var(--line);text-align:left}
+.ci div:last-child{border:0}
+.ci span{display:block;color:var(--mute);font-size:12.5px}
+.ci b{font-weight:500;font-size:15px}
+.cc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);text-align:left;max-width:960px;margin:0 auto}
+.cx{padding:22px 24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.cx:last-child{border:0}
+.cx span{color:var(--mute);font-size:12.5px}
+.cx a{font:600 21px "Cormorant Garamond",serif;text-decoration:none;overflow-wrap:anywhere;transition:color .2s}
+.cx a:hover{color:var(--red2)}
+.cx button{align-self:flex-start;margin-top:8px;background:none;border:1px solid var(--line);color:var(--mute);font:500 13px Inter,sans-serif;padding:6px 14px;min-height:36px;cursor:pointer}
+.cx button:hover{border-color:var(--red);color:var(--ink)}
+.ct .cm{font-size:14px;margin:26px auto 0}
+@media(max-width:760px){.cc{grid-template-columns:1fr}.cx{border-right:0;border-bottom:1px solid var(--line)}}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer a:hover{color:var(--ink)}
+@media(max-width:640px){.ci{grid-template-columns:1fr;width:100%}.ci div{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="ct" id="contato"><div class="wrap">
+  <h2>Vamos <i>conversar</i></h2>
+  <p>Aberto a novas experiências, aprendizados e oportunidades, em tecnologia e no Direito.</p>
+  <div class="cc">
+    <div class="cx"><span>WhatsApp</span><a href="https://wa.me/5514996545771">(14) 99654-5771</a><button type="button" data-c="(14) 99654-5771">Copiar</button></div>
+    <div class="cx"><span>E-mail</span><a href="mailto:miguelrol.1407@gmail.com">miguelrol.1407@gmail.com</a><button type="button" data-c="miguelrol.1407@gmail.com">Copiar</button></div>
+    <div class="cx"><span>Instagram</span><a href="https://www.instagram.com/miguelrol_10/">@miguelrol_10</a><button type="button" data-c="@miguelrol_10">Copiar</button></div>
+  </div>
+  <p class="cm">Marília, SP · Grupo Facimus · Suporte técnico em T.I.</p>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Miguel Rol</span><span>(14) 99654-5771 · miguelrol.1407@gmail.com</span><a href="#inicio">Voltar ao topo ↑</a></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const now=new Date(),D=(y,m)=>new Date(y,m-1,1);
+const months=(a,b)=>(b.getFullYear()-a.getFullYear())*12+(b.getMonth()-a.getMonth())+(b.getDate()-a.getDate())/30;
+const mt=n=>n===1?'1 mês':n+' meses';
+const tec=Math.max(0,Math.floor(months(D(2026,2),now))),tot=Math.max(0,Math.floor(months(D(2025,5),now)));
+
+$('nums').innerHTML=[['4.000+','P.As no mapa'],[tot,'meses de Facimus'],[tec,'meses como técnico'],['2','graduações']].map(n=>`<div><b>${n[0]}</b><span>${n[1]}</span></div>`).join('');
+$('tecd').textContent=mt(tec);
+
+$('cp').innerHTML+=[['Suporte técnico ao usuário',5],['Gestão de estoque',5],['Hardware e formatação',5],['Active Directory e GPO',4],['Planilhas e relatórios',4],['Redes',3],['Impressoras Ricoh',4],['HTML e CSS',3]].map(c=>`<div><span>${c[0]}</span><span class="lv" aria-label="${c[1]} de 5">${[1,2,3,4,5].map(i=>`<i class="${i<=c[1]?'f':''}"></i>`).join('')}</span></div>`).join('');
+
+$('pjs').innerHTML=[
+ ['I','Facimus · Documentação','Guia de T.I.','Manual interno para os novos funcionários do T.I., com formatação, movimentações, prazos de SLA, contatos e base de conhecimento.','Processos · Onboarding'],
+ ['II','Facimus · Controle','Relatório de estoque','Planilha semanal com o estoque de cada item, o mínimo fixo e o que está em manutenção, mostrando quanto falta para completar.','Excel · Inventário'],
+ ['III','Freelance · Web','Rol Consultoria','Site imobiliário do corretor Cleber Rol, com imóveis à venda, a história dele e um painel próprio para publicar anúncios.','HTML · CSS · JavaScript · Supabase','https://rol-consultoria.netlify.app']
+].map(p=>`<article class="pj"><div class="n">${p[0]}</div><div class="k">${p[1]}</div><h3>${p[2]}</h3><p>${p[3]}</p><div class="tg">${p[4]}</div>${p[5]?`<a href="${p[5]}">Ver site no ar ↗</a>`:''}</article>`).join('');
+
+const s=D(2025,5),e=D(2027,11),T=months(s,e),dn=Math.max(0,Math.min(T,months(s,now))),pc=Math.round(dn/T*100);
+$('adsp').textContent=pc+'% concluído';$('adst').textContent='Faltam cerca de '+mt(Math.max(0,Math.ceil(T-dn)));
+const toD=Math.ceil(months(now,D(2027,1)));$('dirt').textContent=toD>0?'começa em '+mt(toD):'em andamento';
+const bo=new IntersectionObserver(es=>{if(es[0].isIntersecting){$('adsb').style.width=pc+'%';bo.disconnect()}});bo.observe($('adsb'));
+setTimeout(()=>{$('adsb').style.width=pc+'%'},3000);
+
+document.querySelectorAll('.cx button').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='Copiado'}catch(e){b.textContent=b.dataset.c}setTimeout(()=>b.textContent='Copiar',1800)}));
+const no=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)document.querySelectorAll('#nv a').forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(x=>no.observe(x));
+}
+</script>
+</body>
+</html>
